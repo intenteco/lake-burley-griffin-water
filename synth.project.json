@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "lake-burley-griffin-water",
+  "domain": "biosphere",
+  "asset_kind": "water",
+  "work_packet": "TW-10",
+  "biome_id": "canberra-basin-temperate-woodland",
+  "entity_iri": "https://ecopunk.org/entity/hydrology/lake-burley-griffin-water",
+  "entry_source": "source/lake-burley-griffin-water.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
