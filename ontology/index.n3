@@ -1,7 +1,7 @@
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix ecopunk: <https://ns.civics.au/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
-<https://ecopunk.org/entity/hydrology/lake-burley-griffin-water> a ecopunk:WaterBody ;
+<https://ns.civics.au/eco-intent/entity/hydrology/lake-burley-griffin-water> a ecopunk:WaterBody ;
     dct:title "Lake Burley Griffin Water" ;
     ecopunk:biomeId "canberra-basin-temperate-woodland" ;
-    ecopunk:primaryLandform <https://ecopunk.org/entity/hydrology/lake-burley-griffin-water#landform> .
+    ecopunk:primaryLandform <https://ns.civics.au/eco-intent/entity/hydrology/lake-burley-griffin-water#landform> .

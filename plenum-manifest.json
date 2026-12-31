@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/hydrology/lake-burley-griffin-water",
+  "@id": "https://ns.civics.au/ecopunk/entity/hydrology/lake-burley-griffin-water",
   "slug": "lake-burley-griffin-water",
   "title": "Lake Burley Griffin Water",
   "source_repo": "eco-intent",

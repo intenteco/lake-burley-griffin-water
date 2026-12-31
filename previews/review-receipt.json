@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 52288,
-    "path": "\\\\?\\C:\\github\\eco-intent\\lake-burley-griffin-water\\dist\\lake-burley-griffin-water.10d",
+    "path": "\\/?/<workspace>/eco-intent/lake-burley-griffin-water/dist/lake-burley-griffin-water.10d",
     "sha256": "c3601868f91f21a0ba9c150369fc606a9730b2b2310f8e229bb6680f45a9a32d"
   },
   "textures": {
