@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 75.4337387084961,
     "screen_space_ao_available": true,
@@ -60,9 +60,9 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 459200,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\lake-burley-griffin-water\\subd\\export\\lake-burley-griffin-water-pbr.10d",
-    "sha256": "5e5636e5816740b0ee99bfa4c17f1799fd7b7c7d6b69471b623e5446d9da3560"
+    "bytes": 459456,
+    "path": "\\\\?\\C:\\github\\eco-intent\\lake-burley-griffin-water\\dist\\lake-burley-griffin-water-pbr.10d",
+    "sha256": "cddb780b0d2b1d9517b15d88b1a037f99e06da8c6705bdba6dd2b5e49382ae8c"
   },
   "textures": {
     "auto_discovered": false,
@@ -72,7 +72,7 @@
   },
   "views": [
     {
-      "bytes": 4793822,
+      "bytes": 684931,
       "camera_distance_applied": 75.4337387084961,
       "camera_distance_requested": 75.4337387084961,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +83,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "0d9a9b4f3e8af252208510f09b9f4a173cb52796efd0f6daaa9b0e2de10f21d1",
-      "width": 2048
+      "height": 768,
+      "sha256": "ec55688383cd34a50646bd3ebe56a4460d651ee85200fb3a5e72477a88082d2e",
+      "width": 768
     },
     {
-      "bytes": 4739707,
+      "bytes": 671128,
       "camera_distance_applied": 75.4337387084961,
       "camera_distance_requested": 75.4337387084961,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +99,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "fe8acd1baaf64512695845d3ac442ba9a77ac47b2ae21b95e6dbc0d48b9c5e48",
-      "width": 2048
+      "height": 768,
+      "sha256": "784325d52bc2099fef3e9679801f973d6954f58af438e62e46b5d2379da6885e",
+      "width": 768
     },
     {
-      "bytes": 4732111,
+      "bytes": 669410,
       "camera_distance_applied": 75.4337387084961,
       "camera_distance_requested": 75.4337387084961,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +115,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "5256f7355d45bfc47ac1926f4b07dc899343111dd508680cda36a8c73f8c0816",
-      "width": 2048
+      "height": 768,
+      "sha256": "958739ab54c486bb49e5605da1c43f1fb03b149b8dd3f26e8c21a6b452db2a0c",
+      "width": 768
     }
   ]
 }
